@@ -26,14 +26,23 @@ O projeto foi desenvolvido com foco em explorar conceitos de redes, concorrênci
 
 chat-socket-python/
 │
+
 ├── server/
+
 │ └── server.py
+
 │
+
 ├── client/
+
 │ ├── client_core.py
+
 │ └── client_gui.pyw
+
 │
+
 └── README.md
+
 
 ### 🔹 Servidor
 
